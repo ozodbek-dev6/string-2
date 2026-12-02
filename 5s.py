@@ -3,7 +3,7 @@
 #  va agar narx 5000000 so'mdan katta bo'lsa - "Qimmat mahsulot", aks 
 # holda "Arzon mahsulot" deb chiqarilsin.
 
-mahsulot = input()
+mahsulot = input("tivari kiriting: ")
 
 narx = ""
 
